@@ -20,3 +20,9 @@ Every new implementations comes with the documentation of the codes. Please care
     - Refactor the exist tool that you are going to use it if needed.
     - It all test passed you can start to implement the new functionality.
     - Never push if some tests are not passing.
+
+**_Prefer 'git rebase' to 'git merge'_**. Use 'git rebase master' before creating pull request to master branch. Git rebase allows you to maintain simple linear structure of the project. 
+
+When you use 'git rebase', you will have to resolve conflicts very often. Resolve conflicts at particular stage, then check the status, use 'git add' and then 'git rebase --continue'. Remember that 'git status' is your friend! 
+
+After resolving all conflicts you can use 'git pull' and then 'git push' commands to push the changes to the remote repository. Then, just create a pull request.
