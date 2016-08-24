@@ -13,7 +13,6 @@ To merge your codes:
 Everyday refresh your local repository(git pull origin master)
 
 Every new implementations comes with the documentation of the codes. Please care about the documentation. It is as important as the implementation. We use TDD to implement things.
-
     - Before you implement something pull the master branch.
     - Check if there is some classes to help you implementing faster your functionality.
     - If you need some tools ask the cow workers if something exist.
