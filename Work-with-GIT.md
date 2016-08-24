@@ -1,0 +1,13 @@
+Branches:
+
+   - Feature/{name of the functionality} when you add a new functionality to the system
+   - Fix-Request/{name of the functionality} when you want ask for a fix or some performance issues
+   - Fixed/{name of the functionality} if you refactor or fix some issues
+
+To merge your codes:
+1. Create a valid branch(branch name must be unique).
+2. Push it to the repository.
+3. Ask someone to review your code and create a pull request.
+4. Check if he review and care about your pull request
+
+Everyday refresh your local repository(git pull origin master)
