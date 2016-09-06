@@ -1,7 +1,14 @@
 ============================================
-LAUNCHING APPLICATION
+LAUNCHING APPLICATION (LINUX)
 ============================================
 Run a command:
-bash run.sh 10.30.0.103
 
-Replace the IP number with the IP of DB server.
+bash run.sh {IP}
+
+where {IP} is the IP address of DB server.
+
+Then visit:
+
+http://localhost:8090/
+
+in your web browser.
